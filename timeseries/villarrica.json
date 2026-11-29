@@ -1035,7 +1035,8 @@
         "2026-11-20T14:37:51",
         "2026-11-23T14:36:49",
         "2026-11-25T14:27:51",
-        "2026-11-27T14:28:01"
+        "2026-11-27T14:28:01",
+        "2026-11-28T14:37:41"
       ],
       "y": [
         10.0,
@@ -2068,7 +2069,8 @@
         0.1,
         1.0,
         5.0,
-        6.0
+        6.0,
+        3.0
       ],
       "text": [
         "data_mounts/villarrica/2020/villarrica_20200119T143659_B12B11B8A_nir.png",
@@ -3101,19 +3103,20 @@
         "data_mounts/villarrica/2026/villarrica_20261120T143751_B12B11B8A_nir.png",
         "data_mounts/villarrica/2026/villarrica_20261123T143649_B12B11B8A_nir.png",
         "data_mounts/villarrica/2026/villarrica_20261125T142751_B12B11B8A_nir.png",
-        "data_mounts/villarrica/2026/villarrica_20261127T142801_B12B11B8A_nir.png"
+        "data_mounts/villarrica/2026/villarrica_20261127T142801_B12B11B8A_nir.png",
+        "data_mounts/villarrica/2026/villarrica_20261128T143741_B12B11B8A_nir.png"
       ]
     },
     {
       "name": "tbar_nir",
       "x": [
-        "2026-11-27T14:28:01",
-        "2026-11-27T14:28:01",
-        "2026-11-27T14:28:01"
+        "2026-11-28T14:37:41",
+        "2026-11-28T14:37:41",
+        "2026-11-28T14:37:41"
       ],
       "y": [
         0.1,
-        6.0,
+        3.0,
         100000.0
       ],
       "text": ""
@@ -16264,5 +16267,5 @@
       ]
     }
   ],
-  "fetched_at": "2026-11-28T20:18:50.061336+00:00"
+  "fetched_at": "2026-11-29T07:42:11.097469+00:00"
 }
