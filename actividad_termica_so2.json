@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T08:41:25.682837+00:00",
+ "generated_at": "2026-12-01T02:33:51.706006+00:00",
  "source": "mounts-project.com (Valade et al. 2019, TU Berlin / GFZ)",
  "notes": {
   "swir": "N de pixeles termicos anomalos sobre Sentinel-2 L1C TOA (Massimetti+ 2020). NO son watts radiantes: no es comparable con el VRP de MIROVA.",
@@ -2902,10 +2902,10 @@
      "unit": "tons",
      "sensor": "Sentinel-5P",
      "description": "SO2 columnar integrado AOI, perfil PBL TROPOMI",
-     "n_points": 2542,
+     "n_points": 2543,
      "n_detections": 152,
      "first_date": "2020-01-01T18:36:02",
-     "last_date": "2026-11-29T18:25:46",
+     "last_date": "2026-11-30T18:05:46",
      "data": [
       {
        "date": "2020-01-01T18:36:02",
@@ -18158,6 +18158,12 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/lascar/2026/lascar_20261129T1825_SO2_PBL.png"
+      },
+      {
+       "date": "2026-11-30T18:05:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/lascar/2026/lascar_20261130T1805_SO2_PBL.png"
       }
      ]
     }
@@ -18172,10 +18178,10 @@
      "unit": "S2Pix",
      "sensor": "Sentinel-2",
      "description": "N pixeles termicos anomalos (Massimetti+ 2020)",
-     "n_points": 946,
+     "n_points": 947,
      "n_detections": 40,
      "first_date": "2020-10-07T14:27:41",
-     "last_date": "2026-11-28T14:37:41",
+     "last_date": "2026-11-30T14:27:19",
      "data": [
       {
        "date": "2020-10-07T14:27:41",
@@ -23852,6 +23858,12 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261128T143741_B12B11B8A_nir.png"
+      },
+      {
+       "date": "2026-11-30T14:27:19",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261130T142719_B12B11B8A_nir.png"
       }
      ]
     },
@@ -23860,10 +23872,10 @@
      "unit": "tons",
      "sensor": "Sentinel-5P",
      "description": "SO2 columnar integrado AOI, perfil PBL TROPOMI",
-     "n_points": 2780,
+     "n_points": 2782,
      "n_detections": 23,
      "first_date": "2020-10-06T17:59:31",
-     "last_date": "2026-11-29T18:20:46",
+     "last_date": "2026-11-30T19:40:46",
      "data": [
       {
        "date": "2020-10-06T17:59:31",
@@ -40544,6 +40556,18 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261129T1820_SO2_PBL.png"
+      },
+      {
+       "date": "2026-11-30T18:00:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261130T1800_SO2_PBL.png"
+      },
+      {
+       "date": "2026-11-30T19:40:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261130T1940_SO2_PBL.png"
       }
      ]
     }
@@ -40586,10 +40610,10 @@
      "unit": "S2Pix",
      "sensor": "Sentinel-2",
      "description": "N pixeles termicos anomalos (Massimetti+ 2020)",
-     "n_points": 797,
-     "n_detections": 266,
+     "n_points": 798,
+     "n_detections": 267,
      "first_date": "2018-08-17T14:37:39",
-     "last_date": "2026-11-28T14:37:41",
+     "last_date": "2026-11-30T14:27:19",
      "data": [
       {
        "date": "2018-08-17T14:37:39",
@@ -45372,6 +45396,12 @@
        "value": 21.0,
        "detection": true,
        "image_path": "data_mounts/nevadoschillan/2026/nevadoschillan_20261128T143741_B12B11B8A_nir.png"
+      },
+      {
+       "date": "2026-11-30T14:27:19",
+       "value": 4.0,
+       "detection": true,
+       "image_path": "data_mounts/nevadoschillan/2026/nevadoschillan_20261130T142719_B12B11B8A_nir.png"
       }
      ]
     },
@@ -45380,10 +45410,10 @@
      "unit": "tons",
      "sensor": "Sentinel-5P",
      "description": "SO2 columnar integrado AOI, perfil PBL TROPOMI",
-     "n_points": 2849,
+     "n_points": 2851,
      "n_detections": 1,
      "first_date": "2020-10-06T17:59:31",
-     "last_date": "2026-11-29T18:20:46",
+     "last_date": "2026-11-30T19:40:46",
      "data": [
       {
        "date": "2020-10-06T17:59:31",
@@ -62478,6 +62508,18 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/nevadoschillan/2026/nevadoschillan_20261129T1820_SO2_PBL.png"
+      },
+      {
+       "date": "2026-11-30T18:00:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/nevadoschillan/2026/nevadoschillan_20261130T1800_SO2_PBL.png"
+      },
+      {
+       "date": "2026-11-30T19:40:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/nevadoschillan/2026/nevadoschillan_20261130T1940_SO2_PBL.png"
       }
      ]
     }
@@ -62492,10 +62534,10 @@
      "unit": "S2Pix",
      "sensor": "Sentinel-2",
      "description": "N pixeles termicos anomalos (Massimetti+ 2020)",
-     "n_points": 947,
+     "n_points": 948,
      "n_detections": 41,
      "first_date": "2020-10-07T14:27:41",
-     "last_date": "2026-11-28T14:37:41",
+     "last_date": "2026-11-30T14:27:19",
      "data": [
       {
        "date": "2020-10-07T14:27:41",
@@ -68178,6 +68220,12 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/copahue/2026/copahue_20261128T143741_B12B11B8A_nir.png"
+      },
+      {
+       "date": "2026-11-30T14:27:19",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/copahue/2026/copahue_20261130T142719_B12B11B8A_nir.png"
       }
      ]
     },
@@ -68186,10 +68234,10 @@
      "unit": "tons",
      "sensor": "Sentinel-5P",
      "description": "SO2 columnar integrado AOI, perfil PBL TROPOMI",
-     "n_points": 2838,
+     "n_points": 2840,
      "n_detections": 35,
      "first_date": "2020-10-06T17:59:31",
-     "last_date": "2026-11-29T18:20:46",
+     "last_date": "2026-11-30T19:40:46",
      "data": [
       {
        "date": "2020-10-06T17:59:31",
@@ -85218,6 +85266,18 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/copahue/2026/copahue_20261129T1820_SO2_PBL.png"
+      },
+      {
+       "date": "2026-11-30T18:00:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/copahue/2026/copahue_20261130T1800_SO2_PBL.png"
+      },
+      {
+       "date": "2026-11-30T19:40:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/copahue/2026/copahue_20261130T1940_SO2_PBL.png"
       }
      ]
     }
@@ -85232,10 +85292,10 @@
      "unit": "S2Pix",
      "sensor": "Sentinel-2",
      "description": "N pixeles termicos anomalos (Massimetti+ 2020)",
-     "n_points": 272,
+     "n_points": 273,
      "n_detections": 17,
      "first_date": "2023-01-25T14:27:11",
-     "last_date": "2026-11-27T14:28:01",
+     "last_date": "2026-11-30T14:27:19",
      "data": [
       {
        "date": "2023-01-25T14:27:11",
@@ -86868,6 +86928,12 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/llaima/2026/llaima_20261127T142801_B12B11B8A_nir.png"
+      },
+      {
+       "date": "2026-11-30T14:27:19",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/llaima/2026/llaima_20261130T142719_B12B11B8A_nir.png"
       }
      ]
     },
@@ -86876,10 +86942,10 @@
      "unit": "tons",
      "sensor": "Sentinel-5P",
      "description": "SO2 columnar integrado AOI, perfil PBL TROPOMI",
-     "n_points": 1851,
+     "n_points": 1853,
      "n_detections": 4,
      "first_date": "2023-01-21T18:08:00",
-     "last_date": "2026-11-29T20:00:46",
+     "last_date": "2026-11-30T19:40:46",
      "data": [
       {
        "date": "2023-01-21T18:08:00",
@@ -97986,6 +98052,18 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/llaima/2026/llaima_20261129T2000_SO2_PBL.png"
+      },
+      {
+       "date": "2026-11-30T18:00:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/llaima/2026/llaima_20261130T1800_SO2_PBL.png"
+      },
+      {
+       "date": "2026-11-30T19:40:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/llaima/2026/llaima_20261130T1940_SO2_PBL.png"
       }
      ]
     }
@@ -98000,10 +98078,10 @@
      "unit": "S2Pix",
      "sensor": "Sentinel-2",
      "description": "N pixeles termicos anomalos (Massimetti+ 2020)",
-     "n_points": 1032,
+     "n_points": 1033,
      "n_detections": 423,
      "first_date": "2020-01-19T14:36:59",
-     "last_date": "2026-11-28T14:37:41",
+     "last_date": "2026-11-30T14:27:19",
      "data": [
       {
        "date": "2020-01-19T14:36:59",
@@ -104196,6 +104274,12 @@
        "value": 3.0,
        "detection": true,
        "image_path": "data_mounts/villarrica/2026/villarrica_20261128T143741_B12B11B8A_nir.png"
+      },
+      {
+       "date": "2026-11-30T14:27:19",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/villarrica/2026/villarrica_20261130T142719_B12B11B8A_nir.png"
       }
      ]
     },
@@ -104204,10 +104288,10 @@
      "unit": "tons",
      "sensor": "Sentinel-5P",
      "description": "SO2 columnar integrado AOI, perfil PBL TROPOMI",
-     "n_points": 3318,
+     "n_points": 3320,
      "n_detections": 35,
      "first_date": "2020-01-01T18:31:02",
-     "last_date": "2026-11-29T20:00:46",
+     "last_date": "2026-11-30T19:40:46",
      "data": [
       {
        "date": "2020-01-01T18:31:02",
@@ -124116,6 +124200,18 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/villarrica/2026/villarrica_20261129T2000_SO2_PBL.png"
+      },
+      {
+       "date": "2026-11-30T18:00:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/villarrica/2026/villarrica_20261130T1800_SO2_PBL.png"
+      },
+      {
+       "date": "2026-11-30T19:40:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/villarrica/2026/villarrica_20261130T1940_SO2_PBL.png"
       }
      ]
     }
