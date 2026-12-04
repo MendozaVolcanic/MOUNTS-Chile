@@ -16205,3 +16205,7 @@ date,volcano,value,detection,unit,track,product,sensor,image_path
 2026-12-03T18:45:46,Nevados de Chillan,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/nevadoschillan/2026/nevadoschillan_20261203T1845_SO2_PBL.png
 2026-12-03T18:45:46,Planchon-Peteroa,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/planchonpeteroa/2026/planchonpeteroa_20261203T1845_SO2_PBL.png
 2026-12-03T18:45:46,Villarrica,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/villarrica/2026/villarrica_20261203T1845_SO2_PBL.png
+2026-12-04T18:25:46,Llaima,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/llaima/2026/llaima_20261204T1825_SO2_PBL.png
+2026-12-04T18:25:46,Nevados de Chillan,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/nevadoschillan/2026/nevadoschillan_20261204T1825_SO2_PBL.png
+2026-12-04T18:25:46,Planchon-Peteroa,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/planchonpeteroa/2026/planchonpeteroa_20261204T1825_SO2_PBL.png
+2026-12-04T18:25:46,Villarrica,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/villarrica/2026/villarrica_20261204T1825_SO2_PBL.png
