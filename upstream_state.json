@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T07:48:26.279504+00:00",
+  "checked_at": "2026-12-04T08:04:48.656345+00:00",
   "news_hash": "ad4239a094ae9b86",
   "about_hash": "0569c10d1433b53a",
   "citation": {
@@ -47,7 +47,7 @@
       "cl"
     ]
   ],
-  "n_volcanoes_global": 100,
+  "n_volcanoes_global": 101,
   "schemas": {
     "lascar": {
       "valid": true,

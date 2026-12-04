@@ -1341,3 +1341,4 @@ date,volcano,value,detection,unit,track,product,sensor,image_path
 2026-11-26T09:56:31,Copahue,344212.0,true,Npix_coh<0.5,desc,coh_desc,Sentinel-1,data_mounts/copahue/2026/copahue_20261114T095632_20261126T095631_VV_coh.png
 2026-11-26T09:56:31,Llaima,392941.0,true,Npix_coh<0.5,desc,coh_desc,Sentinel-1,data_mounts/llaima/2026/llaima_20261114T095632_20261126T095631_VV_coh.png
 2026-12-01T10:00:38,Lascar,15268.0,true,Npix_coh<0.5,desc,coh_desc,Sentinel-1,data_mounts/lascar/2026/lascar_20261119T100039_20261201T100038_VV_coh.png
+2026-12-03T23:26:57,Planchon-Peteroa,436195.0,true,Npix_coh<0.5,asc,coh_asc,Sentinel-1,data_mounts/planchonpeteroa/2026/planchonpeteroa_20261121T232657_20261203T232657_VV_coh.png
