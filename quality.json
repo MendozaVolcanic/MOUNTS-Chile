@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:00:56.608410+00:00",
+  "generated_at": "2026-12-05T08:04:11.960783+00:00",
   "gaps": {
     "lascar": {
       "swir": {
@@ -301,10 +301,10 @@
         "gaps_top5": []
       },
       "so2": {
-        "n_observations": 2843,
+        "n_observations": 2844,
         "first_date": "2020-10-06T17:59:31",
-        "last_date": "2026-12-03T18:45:46",
-        "total_span_days": 2249,
+        "last_date": "2026-12-04T18:25:46",
+        "total_span_days": 2250,
         "coverage_pct": 126.4,
         "n_gaps": 2,
         "largest_gap_days": 10,
