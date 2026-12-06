@@ -14,11 +14,11 @@
     "old_date": "20261203"
   },
   "nevados-de-chillan": {
-    "new": "latest/nevados-de-chillan/diff/new_nevadoschillan_20261203T143649_B12B11B8A_nir.png",
-    "old": "latest/nevados-de-chillan/diff/old_nevadoschillan_20261130T142719_B12B11B8A_nir.png",
+    "new": "latest/nevados-de-chillan/diff/new_nevadoschillan_20261205T142751_B12B11B8A_nir.png",
+    "old": "latest/nevados-de-chillan/diff/old_nevadoschillan_20261203T143649_B12B11B8A_nir.png",
     "diff": "latest/nevados-de-chillan/diff/diff.png",
-    "new_date": "20261203",
-    "old_date": "20261130"
+    "new_date": "20261205",
+    "old_date": "20261203"
   },
   "copahue": {
     "new": "latest/copahue/diff/new_copahue_20261205T142751_B12B11B8A_nir.png",
