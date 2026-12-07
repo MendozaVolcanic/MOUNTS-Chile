@@ -1858,3 +1858,4 @@ date,value,detection,unit,product,sensor,image_path,image_url
 2026-12-04T18:25:46,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/llaima/2026/llaima_20261204T1825_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/llaima/2026/llaima_20261204T1825_SO2_PBL.png
 2026-12-05T18:10:46,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/llaima/2026/llaima_20261205T1810_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/llaima/2026/llaima_20261205T1810_SO2_PBL.png
 2026-12-05T19:50:47,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/llaima/2026/llaima_20261205T1950_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/llaima/2026/llaima_20261205T1950_SO2_PBL.png
+2026-12-06T19:30:47,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/llaima/2026/llaima_20261206T1930_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/llaima/2026/llaima_20261206T1930_SO2_PBL.png

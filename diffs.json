@@ -1,10 +1,10 @@
 {
   "lascar": {
-    "new": "latest/lascar/diff/new_lascar_20261128T143741_B12B11B8A_nir.png",
-    "old": "latest/lascar/diff/old_lascar_20261123T143649_B12B11B8A_nir.png",
+    "new": "latest/lascar/diff/new_lascar_20261203T143649_B12B11B8A_nir.png",
+    "old": "latest/lascar/diff/old_lascar_20261128T143741_B12B11B8A_nir.png",
     "diff": "latest/lascar/diff/diff.png",
-    "new_date": "20261128",
-    "old_date": "20261123"
+    "new_date": "20261203",
+    "old_date": "20261128"
   },
   "planchon-peteroa": {
     "new": "latest/planchon-peteroa/diff/new_planchonpeteroa_20261205T142751_B12B11B8A_nir.png",
