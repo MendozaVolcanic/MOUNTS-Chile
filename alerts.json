@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T02:18:37.284409+00:00",
+  "generated_at": "2026-12-08T18:46:56.143913+00:00",
   "lookback_days": 30,
   "threshold": 3.0,
-  "count": 15,
+  "count": 14,
   "alerts": [
     {
       "date": "2026-11-23T14:36:49",
@@ -71,18 +71,6 @@
       "zscore": 41.8,
       "run_length": 4,
       "persistent": true,
-      "volcano": "Nevados de Chillan",
-      "volcano_key": "nevados-de-chillan",
-      "product": "SWIR",
-      "unit": "S2Pix"
-    },
-    {
-      "date": "2026-11-08T14:37:41",
-      "value": 18.0,
-      "baseline": 0.1,
-      "zscore": 35.8,
-      "run_length": 1,
-      "persistent": false,
       "volcano": "Nevados de Chillan",
       "volcano_key": "nevados-de-chillan",
       "product": "SWIR",
