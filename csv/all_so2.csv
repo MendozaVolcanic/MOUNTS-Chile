@@ -16231,3 +16231,10 @@ date,volcano,value,detection,unit,track,product,sensor,image_path
 2026-12-06T19:30:47,Nevados de Chillan,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/nevadoschillan/2026/nevadoschillan_20261206T1930_SO2_PBL.png
 2026-12-06T19:30:47,Planchon-Peteroa,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/planchonpeteroa/2026/planchonpeteroa_20261206T1930_SO2_PBL.png
 2026-12-06T19:30:47,Villarrica,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/villarrica/2026/villarrica_20261206T1930_SO2_PBL.png
+2026-12-07T17:35:46,Lascar,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/lascar/2026/lascar_20261207T1735_SO2_PBL.png
+2026-12-07T19:10:47,Copahue,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/copahue/2026/copahue_20261207T1910_SO2_PBL.png
+2026-12-07T19:10:47,Llaima,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/llaima/2026/llaima_20261207T1910_SO2_PBL.png
+2026-12-07T19:10:47,Nevados de Chillan,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/nevadoschillan/2026/nevadoschillan_20261207T1910_SO2_PBL.png
+2026-12-07T19:10:47,Planchon-Peteroa,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/planchonpeteroa/2026/planchonpeteroa_20261207T1910_SO2_PBL.png
+2026-12-07T19:10:47,Villarrica,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/villarrica/2026/villarrica_20261207T1910_SO2_PBL.png
+2026-12-07T19:15:47,Lascar,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/lascar/2026/lascar_20261207T1915_SO2_PBL.png
