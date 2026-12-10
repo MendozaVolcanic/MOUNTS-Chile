@@ -273,3 +273,4 @@ date,value,detection,unit,product,sensor,image_path,image_url
 2026-11-27T14:28:01,0.1,false,S2Pix,thermal_swir,Sentinel-2,data_mounts/llaima/2026/llaima_20261127T142801_B12B11B8A_nir.png,http://www.mounts-project.com/static/data_mounts/llaima/2026/llaima_20261127T142801_B12B11B8A_nir.png
 2026-11-30T14:27:19,0.1,false,S2Pix,thermal_swir,Sentinel-2,data_mounts/llaima/2026/llaima_20261130T142719_B12B11B8A_nir.png,http://www.mounts-project.com/static/data_mounts/llaima/2026/llaima_20261130T142719_B12B11B8A_nir.png
 2026-12-05T14:27:51,0.1,false,S2Pix,thermal_swir,Sentinel-2,data_mounts/llaima/2026/llaima_20261205T142751_B12B11B8A_nir.png,http://www.mounts-project.com/static/data_mounts/llaima/2026/llaima_20261205T142751_B12B11B8A_nir.png
+2026-12-10T14:27:19,0.1,false,S2Pix,thermal_swir,Sentinel-2,data_mounts/llaima/2026/llaima_20261210T142719_B12B11B8A_nir.png,http://www.mounts-project.com/static/data_mounts/llaima/2026/llaima_20261210T142719_B12B11B8A_nir.png
