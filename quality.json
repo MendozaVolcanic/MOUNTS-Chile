@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T23:04:53.591941+00:00",
+  "generated_at": "2026-12-11T15:22:59.685938+00:00",
   "gaps": {
     "lascar": {
       "swir": {
-        "n_observations": 481,
+        "n_observations": 482,
         "first_date": "2020-01-04T14:37:21",
-        "last_date": "2026-12-08T14:37:41",
-        "total_span_days": 2530,
-        "coverage_pct": 95.1,
+        "last_date": "2026-12-10T14:37:41",
+        "total_span_days": 2532,
+        "coverage_pct": 95.2,
         "n_gaps": 1,
         "largest_gap_days": 250,
         "gaps_top5": [
@@ -180,11 +180,11 @@
     "laguna-del-maule": {},
     "nevados-de-chillan": {
       "swir": {
-        "n_observations": 802,
+        "n_observations": 803,
         "first_date": "2018-08-17T14:37:39",
-        "last_date": "2026-12-10T14:27:19",
-        "total_span_days": 3036,
-        "coverage_pct": 132.1,
+        "last_date": "2026-12-10T14:37:41",
+        "total_span_days": 3037,
+        "coverage_pct": 132.2,
         "n_gaps": 3,
         "largest_gap_days": 754,
         "gaps_top5": [
@@ -206,9 +206,9 @@
         ]
       },
       "so2": {
-        "n_observations": 2862,
+        "n_observations": 2863,
         "first_date": "2020-10-06T17:59:31",
-        "last_date": "2026-12-10T18:15:47",
+        "last_date": "2026-12-10T19:55:46",
         "total_span_days": 2256,
         "coverage_pct": 126.9,
         "n_gaps": 2,
@@ -301,9 +301,9 @@
         "gaps_top5": []
       },
       "so2": {
-        "n_observations": 2851,
+        "n_observations": 2852,
         "first_date": "2020-10-06T17:59:31",
-        "last_date": "2026-12-10T18:15:47",
+        "last_date": "2026-12-10T19:55:46",
         "total_span_days": 2256,
         "coverage_pct": 126.4,
         "n_gaps": 2,
@@ -392,9 +392,9 @@
         ]
       },
       "so2": {
-        "n_observations": 1864,
+        "n_observations": 1865,
         "first_date": "2023-01-21T18:08:00",
-        "last_date": "2026-12-10T18:15:47",
+        "last_date": "2026-12-10T19:55:46",
         "total_span_days": 1419,
         "coverage_pct": 131.4,
         "n_gaps": 2,

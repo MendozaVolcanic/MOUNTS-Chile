@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:04:56.169696+00:00",
+ "generated_at": "2026-12-11T15:23:01.379931+00:00",
  "source": "mounts-project.com (Valade et al. 2019, TU Berlin / GFZ)",
  "notes": {
   "swir": "N de pixeles termicos anomalos sobre Sentinel-2 L1C TOA (Massimetti+ 2020). NO son watts radiantes: no es comparable con el VRP de MIROVA.",
@@ -16,10 +16,10 @@
      "unit": "S2Pix",
      "sensor": "Sentinel-2",
      "description": "N pixeles termicos anomalos (Massimetti+ 2020)",
-     "n_points": 481,
+     "n_points": 482,
      "n_detections": 221,
      "first_date": "2020-01-04T14:37:21",
-     "last_date": "2026-12-08T14:37:41",
+     "last_date": "2026-12-10T14:37:41",
      "data": [
       {
        "date": "2020-01-04T14:37:21",
@@ -2906,6 +2906,12 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/lascar/2026/lascar_20261208T143741_B12B11B8A_nir.png"
+      },
+      {
+       "date": "2026-12-10T14:37:41",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/lascar/2026/lascar_20261210T143741_B12B11B8A_nir.png"
       }
      ]
     },
@@ -40790,10 +40796,10 @@
      "unit": "S2Pix",
      "sensor": "Sentinel-2",
      "description": "N pixeles termicos anomalos (Massimetti+ 2020)",
-     "n_points": 802,
-     "n_detections": 270,
+     "n_points": 803,
+     "n_detections": 271,
      "first_date": "2018-08-17T14:37:39",
-     "last_date": "2026-12-10T14:27:19",
+     "last_date": "2026-12-10T14:37:41",
      "data": [
       {
        "date": "2018-08-17T14:37:39",
@@ -45606,6 +45612,12 @@
        "value": 3.0,
        "detection": true,
        "image_path": "data_mounts/nevadoschillan/2026/nevadoschillan_20261210T142719_B12B11B8A_nir.png"
+      },
+      {
+       "date": "2026-12-10T14:37:41",
+       "value": 9.0,
+       "detection": true,
+       "image_path": "data_mounts/nevadoschillan/2026/nevadoschillan_20261210T143741_B12B11B8A_nir.png"
       }
      ]
     },
@@ -45614,10 +45626,10 @@
      "unit": "tons",
      "sensor": "Sentinel-5P",
      "description": "SO2 columnar integrado AOI, perfil PBL TROPOMI",
-     "n_points": 2862,
+     "n_points": 2863,
      "n_detections": 1,
      "first_date": "2020-10-06T17:59:31",
-     "last_date": "2026-12-10T18:15:47",
+     "last_date": "2026-12-10T19:55:46",
      "data": [
       {
        "date": "2020-10-06T17:59:31",
@@ -62790,6 +62802,12 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/nevadoschillan/2026/nevadoschillan_20261210T1815_SO2_PBL.png"
+      },
+      {
+       "date": "2026-12-10T19:55:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/nevadoschillan/2026/nevadoschillan_20261210T1955_SO2_PBL.png"
       }
      ]
     }
@@ -68528,10 +68546,10 @@
      "unit": "tons",
      "sensor": "Sentinel-5P",
      "description": "SO2 columnar integrado AOI, perfil PBL TROPOMI",
-     "n_points": 2851,
+     "n_points": 2852,
      "n_detections": 35,
      "first_date": "2020-10-06T17:59:31",
-     "last_date": "2026-12-10T18:15:47",
+     "last_date": "2026-12-10T19:55:46",
      "data": [
       {
        "date": "2020-10-06T17:59:31",
@@ -85638,6 +85656,12 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/copahue/2026/copahue_20261210T1815_SO2_PBL.png"
+      },
+      {
+       "date": "2026-12-10T19:55:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/copahue/2026/copahue_20261210T1955_SO2_PBL.png"
       }
      ]
     }
@@ -87314,10 +87338,10 @@
      "unit": "tons",
      "sensor": "Sentinel-5P",
      "description": "SO2 columnar integrado AOI, perfil PBL TROPOMI",
-     "n_points": 1864,
+     "n_points": 1865,
      "n_detections": 4,
      "first_date": "2023-01-21T18:08:00",
-     "last_date": "2026-12-10T18:15:47",
+     "last_date": "2026-12-10T19:55:46",
      "data": [
       {
        "date": "2023-01-21T18:08:00",
@@ -98502,6 +98526,12 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/llaima/2026/llaima_20261210T1815_SO2_PBL.png"
+      },
+      {
+       "date": "2026-12-10T19:55:46",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/llaima/2026/llaima_20261210T1955_SO2_PBL.png"
       }
      ]
     }
