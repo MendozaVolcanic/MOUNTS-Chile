@@ -22,8 +22,7 @@ TU Berlin / GFZ / UNAM).
 - **Dashboard**: https://mendozavolcanic.github.io/MOUNTS-Chile/
 - **Repo**: https://github.com/MendozaVolcanic/MOUNTS-Chile
 
-**Usuario**: Nicolás Mendoza, geólogo SERNAGEOMIN (Chile). Comunicación en
-español, "por qué" antes que "cómo".
+**Mantenedor**: Nicolás Mendoza, geólogo SERNAGEOMIN (Chile).
 
 ---
 
