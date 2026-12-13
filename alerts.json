@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T04:40:15.515142+00:00",
+  "generated_at": "2026-12-13T21:55:48.465411+00:00",
   "lookback_days": 30,
   "threshold": 3.0,
-  "count": 16,
+  "count": 15,
   "alerts": [
     {
       "date": "2026-11-23T14:36:49",
@@ -22,18 +22,6 @@
       "baseline": 0.1,
       "zscore": 71.8,
       "run_length": 6,
-      "persistent": true,
-      "volcano": "Nevados de Chillan",
-      "volcano_key": "nevados-de-chillan",
-      "product": "SWIR",
-      "unit": "S2Pix"
-    },
-    {
-      "date": "2026-11-13T14:36:49",
-      "value": 25.0,
-      "baseline": 0.1,
-      "zscore": 49.8,
-      "run_length": 3,
       "persistent": true,
       "volcano": "Nevados de Chillan",
       "volcano_key": "nevados-de-chillan",
@@ -137,14 +125,14 @@
       "unit": "S2Pix"
     },
     {
-      "date": "2026-11-13T14:36:49",
-      "value": 3.0,
-      "baseline": 0.1,
-      "zscore": 5.8,
-      "run_length": 1,
+      "date": "2026-12-13T14:36:49",
+      "value": 18.0,
+      "baseline": 2.5,
+      "zscore": 6.458333333333334,
+      "run_length": 2,
       "persistent": false,
-      "volcano": "Villarrica",
-      "volcano_key": "villarrica",
+      "volcano": "Nevados de Chillan",
+      "volcano_key": "nevados-de-chillan",
       "product": "SWIR",
       "unit": "S2Pix"
     },

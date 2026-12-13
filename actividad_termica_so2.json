@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:40:26.785121+00:00",
+ "generated_at": "2026-12-13T21:55:58.198970+00:00",
  "source": "mounts-project.com (Valade et al. 2019, TU Berlin / GFZ)",
  "notes": {
   "swir": "N de pixeles termicos anomalos sobre Sentinel-2 L1C TOA (Massimetti+ 2020). NO son watts radiantes: no es comparable con el VRP de MIROVA.",
@@ -16,10 +16,10 @@
      "unit": "S2Pix",
      "sensor": "Sentinel-2",
      "description": "N pixeles termicos anomalos (Massimetti+ 2020)",
-     "n_points": 482,
+     "n_points": 483,
      "n_detections": 221,
      "first_date": "2020-01-04T14:37:21",
-     "last_date": "2026-12-10T14:37:41",
+     "last_date": "2026-12-13T14:36:49",
      "data": [
       {
        "date": "2020-01-04T14:37:21",
@@ -2912,6 +2912,12 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/lascar/2026/lascar_20261210T143741_B12B11B8A_nir.png"
+      },
+      {
+       "date": "2026-12-13T14:36:49",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/lascar/2026/lascar_20261213T143649_B12B11B8A_nir.png"
       }
      ]
     },
@@ -40838,10 +40844,10 @@
      "unit": "S2Pix",
      "sensor": "Sentinel-2",
      "description": "N pixeles termicos anomalos (Massimetti+ 2020)",
-     "n_points": 803,
-     "n_detections": 271,
+     "n_points": 804,
+     "n_detections": 272,
      "first_date": "2018-08-17T14:37:39",
-     "last_date": "2026-12-10T14:37:41",
+     "last_date": "2026-12-13T14:36:49",
      "data": [
       {
        "date": "2018-08-17T14:37:39",
@@ -45660,6 +45666,12 @@
        "value": 9.0,
        "detection": true,
        "image_path": "data_mounts/nevadoschillan/2026/nevadoschillan_20261210T143741_B12B11B8A_nir.png"
+      },
+      {
+       "date": "2026-12-13T14:36:49",
+       "value": 18.0,
+       "detection": true,
+       "image_path": "data_mounts/nevadoschillan/2026/nevadoschillan_20261213T143649_B12B11B8A_nir.png"
       }
      ]
     },
@@ -62882,10 +62894,10 @@
      "unit": "S2Pix",
      "sensor": "Sentinel-2",
      "description": "N pixeles termicos anomalos (Massimetti+ 2020)",
-     "n_points": 953,
+     "n_points": 954,
      "n_detections": 41,
      "first_date": "2020-10-07T14:27:41",
-     "last_date": "2026-12-10T14:37:41",
+     "last_date": "2026-12-13T14:36:49",
      "data": [
       {
        "date": "2020-10-07T14:27:41",
@@ -68604,6 +68616,12 @@
        "value": 0.1,
        "detection": false,
        "image_path": "data_mounts/copahue/2026/copahue_20261210T143741_B12B11B8A_nir.png"
+      },
+      {
+       "date": "2026-12-13T14:36:49",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/copahue/2026/copahue_20261213T143649_B12B11B8A_nir.png"
       }
      ]
     },
@@ -98648,10 +98666,10 @@
      "unit": "S2Pix",
      "sensor": "Sentinel-2",
      "description": "N pixeles termicos anomalos (Massimetti+ 2020)",
-     "n_points": 1037,
+     "n_points": 1038,
      "n_detections": 424,
      "first_date": "2020-01-19T14:36:59",
-     "last_date": "2026-12-10T14:27:19",
+     "last_date": "2026-12-13T14:36:49",
      "data": [
       {
        "date": "2020-01-19T14:36:59",
@@ -104874,6 +104892,12 @@
        "value": 6.0,
        "detection": true,
        "image_path": "data_mounts/villarrica/2026/villarrica_20261210T142719_B12B11B8A_nir.png"
+      },
+      {
+       "date": "2026-12-13T14:36:49",
+       "value": 0.1,
+       "detection": false,
+       "image_path": "data_mounts/villarrica/2026/villarrica_20261213T143649_B12B11B8A_nir.png"
       }
      ]
     },
