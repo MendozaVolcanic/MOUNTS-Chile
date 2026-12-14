@@ -956,7 +956,8 @@
         "2026-12-05T14:27:51",
         "2026-12-08T14:37:41",
         "2026-12-10T14:27:19",
-        "2026-12-10T14:37:41"
+        "2026-12-10T14:37:41",
+        "2026-12-13T14:36:49"
       ],
       "y": [
         0.1,
@@ -1778,6 +1779,7 @@
         0.1,
         0.1,
         9.0,
+        0.1,
         0.1,
         0.1,
         0.1,
@@ -2864,15 +2866,16 @@
         "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261205T142751_B12B11B8A_nir.png",
         "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261208T143741_B12B11B8A_nir.png",
         "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261210T142719_B12B11B8A_nir.png",
-        "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261210T143741_B12B11B8A_nir.png"
+        "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261210T143741_B12B11B8A_nir.png",
+        "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261213T143649_B12B11B8A_nir.png"
       ]
     },
     {
       "name": "tbar_nir",
       "x": [
-        "2026-12-10T14:37:41",
-        "2026-12-10T14:37:41",
-        "2026-12-10T14:37:41"
+        "2026-12-13T14:36:49",
+        "2026-12-13T14:36:49",
+        "2026-12-13T14:36:49"
       ],
       "y": [
         0.1,
@@ -5681,7 +5684,8 @@
         "2026-12-10T18:15:47",
         "2026-12-11T17:55:46",
         "2026-12-11T19:35:46",
-        "2026-12-12T19:20:47"
+        "2026-12-12T19:20:47",
+        "2026-12-13T19:00:46"
       ],
       "y": [
         0.1,
@@ -8413,6 +8417,7 @@
         0.1,
         0.1,
         45.3,
+        0.1,
         0.1,
         0.1,
         0.1,
@@ -11281,15 +11286,16 @@
         "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261210T1815_SO2_PBL.png",
         "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261211T1755_SO2_PBL.png",
         "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261211T1935_SO2_PBL.png",
-        "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261212T1920_SO2_PBL.png"
+        "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261212T1920_SO2_PBL.png",
+        "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261213T1900_SO2_PBL.png"
       ]
     },
     {
       "name": "tbar_so2",
       "x": [
-        "2026-12-12T19:20:47",
-        "2026-12-12T19:20:47",
-        "2026-12-12T19:20:47"
+        "2026-12-13T19:00:46",
+        "2026-12-13T19:00:46",
+        "2026-12-13T19:00:46"
       ],
       "y": [
         0.1,
@@ -13468,5 +13474,5 @@
       "text": []
     }
   ],
-  "fetched_at": "2026-12-13T21:54:09.931204+00:00"
+  "fetched_at": "2026-12-14T14:26:42.851553+00:00"
 }
