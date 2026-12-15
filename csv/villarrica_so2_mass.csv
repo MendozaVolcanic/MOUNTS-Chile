@@ -3335,3 +3335,4 @@ date,value,detection,unit,product,sensor,image_path,image_url
 2026-12-11T19:35:46,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/villarrica/2026/villarrica_20261211T1935_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/villarrica/2026/villarrica_20261211T1935_SO2_PBL.png
 2026-12-12T19:15:46,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/villarrica/2026/villarrica_20261212T1915_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/villarrica/2026/villarrica_20261212T1915_SO2_PBL.png
 2026-12-13T19:00:46,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/villarrica/2026/villarrica_20261213T1900_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/villarrica/2026/villarrica_20261213T1900_SO2_PBL.png
+2026-12-14T18:40:46,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/villarrica/2026/villarrica_20261214T1840_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/villarrica/2026/villarrica_20261214T1840_SO2_PBL.png
