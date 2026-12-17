@@ -5691,7 +5691,8 @@
         "2026-12-13T19:00:46",
         "2026-12-14T18:40:46",
         "2026-12-15T18:23:05",
-        "2026-12-16T18:03:04"
+        "2026-12-16T18:03:04",
+        "2026-12-16T19:43:04"
       ],
       "y": [
         0.1,
@@ -8423,6 +8424,7 @@
         0.1,
         0.1,
         45.3,
+        0.1,
         0.1,
         0.1,
         0.1,
@@ -11299,15 +11301,16 @@
         "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261213T1900_SO2_PBL.png",
         "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261214T1840_SO2_PBL.png",
         "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261215T1823_SO2_PBL.png",
-        "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261216T1803_SO2_PBL.png"
+        "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261216T1803_SO2_PBL.png",
+        "data_mounts/planchonpeteroa/2026/planchonpeteroa_20261216T1943_SO2_PBL.png"
       ]
     },
     {
       "name": "tbar_so2",
       "x": [
-        "2026-12-16T18:03:04",
-        "2026-12-16T18:03:04",
-        "2026-12-16T18:03:04"
+        "2026-12-16T19:43:04",
+        "2026-12-16T19:43:04",
+        "2026-12-16T19:43:04"
       ],
       "y": [
         0.1,
@@ -13495,5 +13498,5 @@
       "text": []
     }
   ],
-  "fetched_at": "2026-12-16T21:12:51.596824+00:00"
+  "fetched_at": "2026-12-17T06:04:44.810802+00:00"
 }
