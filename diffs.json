@@ -7,11 +7,11 @@
     "old_date": "20261210"
   },
   "planchon-peteroa": {
-    "new": "latest/planchon-peteroa/diff/new_planchonpeteroa_20261217T142751_B12B11B8A_nir.png",
-    "old": "latest/planchon-peteroa/diff/old_planchonpeteroa_20261215T142751_B12B11B8A_nir.png",
+    "new": "latest/planchon-peteroa/diff/new_planchonpeteroa_20261218T143741_B12B11B8A_nir.png",
+    "old": "latest/planchon-peteroa/diff/old_planchonpeteroa_20261217T142751_B12B11B8A_nir.png",
     "diff": "latest/planchon-peteroa/diff/diff.png",
-    "new_date": "20261217",
-    "old_date": "20261215"
+    "new_date": "20261218",
+    "old_date": "20261217"
   },
   "nevados-de-chillan": {
     "new": "latest/nevados-de-chillan/diff/new_nevadoschillan_20261215T142751_B12B11B8A_nir.png",
@@ -35,10 +35,10 @@
     "old_date": "20261215"
   },
   "villarrica": {
-    "new": "latest/villarrica/diff/new_villarrica_20261217T142751_B12B11B8A_nir.png",
-    "old": "latest/villarrica/diff/old_villarrica_20261215T142751_B12B11B8A_nir.png",
+    "new": "latest/villarrica/diff/new_villarrica_20261218T143741_B12B11B8A_nir.png",
+    "old": "latest/villarrica/diff/old_villarrica_20261217T142751_B12B11B8A_nir.png",
     "diff": "latest/villarrica/diff/diff.png",
-    "new_date": "20261217",
-    "old_date": "20261215"
+    "new_date": "20261218",
+    "old_date": "20261217"
   }
 }
