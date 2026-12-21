@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:46:47.572734+00:00",
+  "generated_at": "2026-12-21T05:54:45.519356+00:00",
   "gaps": {
     "lascar": {
       "swir": {
@@ -109,20 +109,20 @@
     },
     "planchon-peteroa": {
       "swir": {
-        "n_observations": 956,
+        "n_observations": 957,
         "first_date": "2020-10-07T14:27:41",
-        "last_date": "2026-12-18T14:37:41",
-        "total_span_days": 2263,
-        "coverage_pct": 211.2,
+        "last_date": "2026-12-20T14:27:19",
+        "total_span_days": 2264,
+        "coverage_pct": 211.4,
         "n_gaps": 0,
         "largest_gap_days": 0,
         "gaps_top5": []
       },
       "so2": {
-        "n_observations": 2806,
+        "n_observations": 2807,
         "first_date": "2020-10-06T17:59:31",
-        "last_date": "2026-12-19T18:48:04",
-        "total_span_days": 2265,
+        "last_date": "2026-12-20T18:28:04",
+        "total_span_days": 2266,
         "coverage_pct": 123.9,
         "n_gaps": 3,
         "largest_gap_days": 10,
