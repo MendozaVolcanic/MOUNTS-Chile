@@ -283,23 +283,24 @@
         
     
             var tile_layer_fd8b71650e5b9fe95dd96c0a0de3729b = L.tileLayer(
-                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
-  "maxZoom": 20,
-  "maxNativeZoom": 20,
+  "maxZoom": 16,
+  "maxNativeZoom": 16,
   "noWrap": false,
-  "attribution": "\u00a9 OpenStreetMap, \u00a9 CartoDB",
-  "subdomains": "abcd",
+  "attribution": "Tiles \u00a9 Esri, HERE, Garmin, \u00a9 OpenStreetMap",
   "detectRetina": false,
   "tms": false,
   "opacity": 1,
 }
-
             );
         
     
             tile_layer_fd8b71650e5b9fe95dd96c0a0de3729b.addTo(map_83164f8224ceaf8439b4f311acd4d937);
+        
+    
+            L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {"maxZoom": 16, "pane": "overlayPane"}).addTo(map_83164f8224ceaf8439b4f311acd4d937);
         
     
             var circle_marker_7fb4b8d63a7d3ad93cf2c7f101ea06dd = L.circleMarker(

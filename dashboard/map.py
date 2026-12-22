@@ -19,12 +19,23 @@ def build_map(status):
         return '<div class="map-section"><h2>Mapa</h2><p>folium no instalado.</p></div>'
 
     # Centro Chile
+    # Fondo Esri Dark Gray (base + etiquetas), sin clave. CARTO dejo de servir
+    # sus teselas raster sin API key en dic-2026 (responden "API KEY REQUIRED").
+    esri = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/"
     m = folium.Map(
         location=[-33.0, -70.5],
         zoom_start=4,
-        tiles="CartoDB dark_matter",
-        attr="© OpenStreetMap, © CartoDB",
+        tiles=esri + "World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+        attr="Tiles © Esri, HERE, Garmin, © OpenStreetMap",
+        max_zoom=16,
     )
+    folium.TileLayer(
+        tiles=esri + "World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+        attr="Esri",
+        overlay=True,
+        control=False,
+        max_zoom=16,
+    ).add_to(m)
 
     for key, name, sid in VOLCANES:
         if key not in COORDS:
