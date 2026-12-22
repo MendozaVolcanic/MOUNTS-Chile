@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_83164f8224ceaf8439b4f311acd4d937 {
+                #map_04693f5f4ef482fd1186f31b3a17552f {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -258,14 +258,14 @@
 <body>
     
     
-            <div class="folium-map" id="map_83164f8224ceaf8439b4f311acd4d937" ></div>
+            <div class="folium-map" id="map_04693f5f4ef482fd1186f31b3a17552f" ></div>
         
 </body>
 <script>
     
     
-            var map_83164f8224ceaf8439b4f311acd4d937 = L.map(
-                "map_83164f8224ceaf8439b4f311acd4d937",
+            var map_04693f5f4ef482fd1186f31b3a17552f = L.map(
+                "map_04693f5f4ef482fd1186f31b3a17552f",
                 {
                     center: [-33.0, -70.5],
                     crs: L.CRS.EPSG3857,
@@ -282,7 +282,7 @@
 
         
     
-            var tile_layer_fd8b71650e5b9fe95dd96c0a0de3729b = L.tileLayer(
+            var tile_layer_fc3a9a994bc9c5044ae24b78f84cee1a = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -290,43 +290,62 @@
   "maxNativeZoom": 16,
   "noWrap": false,
   "attribution": "Tiles \u00a9 Esri, HERE, Garmin, \u00a9 OpenStreetMap",
+  "subdomains": "abc",
   "detectRetina": false,
   "tms": false,
   "opacity": 1,
 }
+
             );
         
     
-            tile_layer_fd8b71650e5b9fe95dd96c0a0de3729b.addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            tile_layer_fc3a9a994bc9c5044ae24b78f84cee1a.addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-            L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {"maxZoom": 16, "pane": "overlayPane"}).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            var tile_layer_e7477839ee3c8ffb361791e2edfc48d2 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 16,
+  "maxNativeZoom": 16,
+  "noWrap": false,
+  "attribution": "Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
         
     
-            var circle_marker_7fb4b8d63a7d3ad93cf2c7f101ea06dd = L.circleMarker(
+            tile_layer_e7477839ee3c8ffb361791e2edfc48d2.addTo(map_04693f5f4ef482fd1186f31b3a17552f);
+        
+    
+            var circle_marker_e2500049d2db380d4c8d11e7c125503d = L.circleMarker(
                 [-23.37, -67.73],
                 {"bubblingMouseEvents": true, "color": "#f1c40f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f1c40f", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-        var popup_c6f8aa76fd37ace8ca0a66dc97c64b62 = L.popup({
+        var popup_8308e80c9194f8ee1c88a7425f3ed8f2 = L.popup({
   "maxWidth": 240,
 });
 
         
             
-                var html_e9bdf05b3ba349754aff8510c7bb68d5 = $(`<div id="html_e9bdf05b3ba349754aff8510c7bb68d5" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Lascar</b><br><span style="color:#666;font-size:11px">Smithsonian 355100</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#f1c40f;font-family:monospace">1.00 (+1.8σ)</td></tr><tr><td>SO2</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>DEF</td><td style="color:#2ecc71;font-family:monospace">0 (+0.0σ)</td></tr><tr><td>COH</td><td style="color:#2ecc71;font-family:monospace">5524 (-1.5σ)</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-lascar" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
-                popup_c6f8aa76fd37ace8ca0a66dc97c64b62.setContent(html_e9bdf05b3ba349754aff8510c7bb68d5);
+                var html_b2dca0d4ce2b0b586c7751ecffcebfa1 = $(`<div id="html_b2dca0d4ce2b0b586c7751ecffcebfa1" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Lascar</b><br><span style="color:#666;font-size:11px">Smithsonian 355100</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#f1c40f;font-family:monospace">1.00 (+1.8σ)</td></tr><tr><td>SO2</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>DEF</td><td style="color:#2ecc71;font-family:monospace">0 (+0.0σ)</td></tr><tr><td>COH</td><td style="color:#2ecc71;font-family:monospace">5524 (-1.5σ)</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-lascar" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
+                popup_8308e80c9194f8ee1c88a7425f3ed8f2.setContent(html_b2dca0d4ce2b0b586c7751ecffcebfa1);
             
         
 
-        circle_marker_7fb4b8d63a7d3ad93cf2c7f101ea06dd.bindPopup(popup_c6f8aa76fd37ace8ca0a66dc97c64b62)
+        circle_marker_e2500049d2db380d4c8d11e7c125503d.bindPopup(popup_8308e80c9194f8ee1c88a7425f3ed8f2)
         ;
 
         
     
     
-            circle_marker_7fb4b8d63a7d3ad93cf2c7f101ea06dd.bindTooltip(
+            circle_marker_e2500049d2db380d4c8d11e7c125503d.bindTooltip(
                 `<div>
                      Lascar — yellow
                  </div>`,
@@ -336,21 +355,21 @@
             );
         
     
-            var marker_73d668d33a3739128752fa18c8db0d0b = L.marker(
+            var marker_2412a4271ae4f13c356a8ef9e2b43687 = L.marker(
                 [-23.37, -67.73],
                 {
 }
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-            var div_icon_4a0857db78b6d43bb68b892c4d26e8d5 = L.divIcon({
+            var div_icon_b326591f25cfffa705d6b7ace8d0cc30 = L.divIcon({
   "html": "\u003cdiv style=\"font-size:10px;color:#fff;text-shadow:1px 1px 2px #000;transform:translate(12px,-6px);white-space:nowrap;font-weight:600\"\u003eLascar\u003c/div\u003e",
   "className": "empty",
 });
         
     
                 {
-                    const element = marker_73d668d33a3739128752fa18c8db0d0b.getElement();
+                    const element = marker_2412a4271ae4f13c356a8ef9e2b43687.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -358,33 +377,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_73d668d33a3739128752fa18c8db0d0b.setIcon(div_icon_4a0857db78b6d43bb68b892c4d26e8d5);
+                marker_2412a4271ae4f13c356a8ef9e2b43687.setIcon(div_icon_b326591f25cfffa705d6b7ace8d0cc30);
             
     
-            var circle_marker_82dcc0d3a080b773520ca8e39b801838 = L.circleMarker(
+            var circle_marker_a57117e17c7f828d46cf4e1129d7855f = L.circleMarker(
                 [-35.24, -70.57],
                 {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-        var popup_56a9e1bb785cb8613123631f64f0c068 = L.popup({
+        var popup_5995d8c8e52aef67d8bc934d3d15f4fc = L.popup({
   "maxWidth": 240,
 });
 
         
             
-                var html_52af40bed8e1c3ffb19e525e6bd49658 = $(`<div id="html_52af40bed8e1c3ffb19e525e6bd49658" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Planchon-Peteroa</b><br><span style="color:#666;font-size:11px">Smithsonian 357040</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>SO2</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>DEF</td><td style="color:#2ecc71;font-family:monospace">0.000316 (+0.0σ)</td></tr><tr><td>COH</td><td style="color:#2ecc71;font-family:monospace">406829 (-1.9σ)</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-planchon-peteroa" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
-                popup_56a9e1bb785cb8613123631f64f0c068.setContent(html_52af40bed8e1c3ffb19e525e6bd49658);
+                var html_8c08d00daf7d7bbfe17da9694419c63d = $(`<div id="html_8c08d00daf7d7bbfe17da9694419c63d" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Planchon-Peteroa</b><br><span style="color:#666;font-size:11px">Smithsonian 357040</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>SO2</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>DEF</td><td style="color:#2ecc71;font-family:monospace">0.000316 (+0.0σ)</td></tr><tr><td>COH</td><td style="color:#2ecc71;font-family:monospace">406829 (-1.9σ)</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-planchon-peteroa" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
+                popup_5995d8c8e52aef67d8bc934d3d15f4fc.setContent(html_8c08d00daf7d7bbfe17da9694419c63d);
             
         
 
-        circle_marker_82dcc0d3a080b773520ca8e39b801838.bindPopup(popup_56a9e1bb785cb8613123631f64f0c068)
+        circle_marker_a57117e17c7f828d46cf4e1129d7855f.bindPopup(popup_5995d8c8e52aef67d8bc934d3d15f4fc)
         ;
 
         
     
     
-            circle_marker_82dcc0d3a080b773520ca8e39b801838.bindTooltip(
+            circle_marker_a57117e17c7f828d46cf4e1129d7855f.bindTooltip(
                 `<div>
                      Planchon-Peteroa — green
                  </div>`,
@@ -394,21 +413,21 @@
             );
         
     
-            var marker_e1f0a2bd52e8290057df932c35a80b7b = L.marker(
+            var marker_606f2cf58e98381ebe2bd9674383d90b = L.marker(
                 [-35.24, -70.57],
                 {
 }
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-            var div_icon_05228609879ba3e2ac06cdbada558142 = L.divIcon({
+            var div_icon_419fdae38bf614da2cfb7fd21f9c9dd4 = L.divIcon({
   "html": "\u003cdiv style=\"font-size:10px;color:#fff;text-shadow:1px 1px 2px #000;transform:translate(12px,-6px);white-space:nowrap;font-weight:600\"\u003ePlanchon-Peteroa\u003c/div\u003e",
   "className": "empty",
 });
         
     
                 {
-                    const element = marker_e1f0a2bd52e8290057df932c35a80b7b.getElement();
+                    const element = marker_606f2cf58e98381ebe2bd9674383d90b.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -416,33 +435,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_e1f0a2bd52e8290057df932c35a80b7b.setIcon(div_icon_05228609879ba3e2ac06cdbada558142);
+                marker_606f2cf58e98381ebe2bd9674383d90b.setIcon(div_icon_419fdae38bf614da2cfb7fd21f9c9dd4);
             
     
-            var circle_marker_62e62d38e27f287219949e0edf42838a = L.circleMarker(
+            var circle_marker_e756e3b1a0da7c1606a06789c7e86718 = L.circleMarker(
                 [-36.1, -70.49],
                 {"bubblingMouseEvents": true, "color": "#3a3f47", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3a3f47", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-        var popup_e9f590f0ff05f2d47ce5bb27cc3625e0 = L.popup({
+        var popup_801b1dafcc1177a0e9430906abadaedd = L.popup({
   "maxWidth": 240,
 });
 
         
             
-                var html_70f755b4db8a71b0161ec1678adb7630 = $(`<div id="html_70f755b4db8a71b0161ec1678adb7630" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Laguna del Maule</b><br><span style="color:#666;font-size:11px">Smithsonian 357061</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#888">—</td></tr><tr><td>SO2</td><td style="color:#888">—</td></tr><tr><td>DEF</td><td style="color:#888">—</td></tr><tr><td>COH</td><td style="color:#888">—</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-laguna-del-maule" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
-                popup_e9f590f0ff05f2d47ce5bb27cc3625e0.setContent(html_70f755b4db8a71b0161ec1678adb7630);
+                var html_c583a7dd98f1f82ef5878869352f9c98 = $(`<div id="html_c583a7dd98f1f82ef5878869352f9c98" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Laguna del Maule</b><br><span style="color:#666;font-size:11px">Smithsonian 357061</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#888">—</td></tr><tr><td>SO2</td><td style="color:#888">—</td></tr><tr><td>DEF</td><td style="color:#888">—</td></tr><tr><td>COH</td><td style="color:#888">—</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-laguna-del-maule" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
+                popup_801b1dafcc1177a0e9430906abadaedd.setContent(html_c583a7dd98f1f82ef5878869352f9c98);
             
         
 
-        circle_marker_62e62d38e27f287219949e0edf42838a.bindPopup(popup_e9f590f0ff05f2d47ce5bb27cc3625e0)
+        circle_marker_e756e3b1a0da7c1606a06789c7e86718.bindPopup(popup_801b1dafcc1177a0e9430906abadaedd)
         ;
 
         
     
     
-            circle_marker_62e62d38e27f287219949e0edf42838a.bindTooltip(
+            circle_marker_e756e3b1a0da7c1606a06789c7e86718.bindTooltip(
                 `<div>
                      Laguna del Maule — gray
                  </div>`,
@@ -452,21 +471,21 @@
             );
         
     
-            var marker_a84851f612ffcac73bc53cf5ed60b849 = L.marker(
+            var marker_8bc0ed203be63f815b20e476b42003c3 = L.marker(
                 [-36.1, -70.49],
                 {
 }
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-            var div_icon_570fd84750cb9d796d100668e81e608a = L.divIcon({
+            var div_icon_3b1de576e2166e96baacd616fe958023 = L.divIcon({
   "html": "\u003cdiv style=\"font-size:10px;color:#fff;text-shadow:1px 1px 2px #000;transform:translate(12px,-6px);white-space:nowrap;font-weight:600\"\u003eLaguna del Maule\u003c/div\u003e",
   "className": "empty",
 });
         
     
                 {
-                    const element = marker_a84851f612ffcac73bc53cf5ed60b849.getElement();
+                    const element = marker_8bc0ed203be63f815b20e476b42003c3.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -474,33 +493,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_a84851f612ffcac73bc53cf5ed60b849.setIcon(div_icon_570fd84750cb9d796d100668e81e608a);
+                marker_8bc0ed203be63f815b20e476b42003c3.setIcon(div_icon_3b1de576e2166e96baacd616fe958023);
             
     
-            var circle_marker_73d0328f33be7a743df9be5c3561bcf1 = L.circleMarker(
+            var circle_marker_01659114f9c247ff4304f6d22d2065a2 = L.circleMarker(
                 [-36.86, -71.38],
                 {"bubblingMouseEvents": true, "color": "#e67e22", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e67e22", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-        var popup_c1ff15f657e16a1d77e6decfafda89b8 = L.popup({
+        var popup_35db0339e8659541eb2f920427cb7e0c = L.popup({
   "maxWidth": 240,
 });
 
         
             
-                var html_ba8d4e3a2048084860e02870cc57bdc3 = $(`<div id="html_ba8d4e3a2048084860e02870cc57bdc3" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Nevados de Chillan</b><br><span style="color:#666;font-size:11px">Smithsonian 357070</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#e67e22;font-family:monospace">34.0 (+4.3σ)</td></tr><tr><td>SO2</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>DEF</td><td style="color:#2ecc71;font-family:monospace">0 (+0.0σ)</td></tr><tr><td>COH</td><td style="color:#2ecc71;font-family:monospace">380133 (-2.6σ)</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-nevados-de-chillan" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
-                popup_c1ff15f657e16a1d77e6decfafda89b8.setContent(html_ba8d4e3a2048084860e02870cc57bdc3);
+                var html_8847ce3d0c82f0453d1b2741828bfa43 = $(`<div id="html_8847ce3d0c82f0453d1b2741828bfa43" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Nevados de Chillan</b><br><span style="color:#666;font-size:11px">Smithsonian 357070</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#e67e22;font-family:monospace">34.0 (+4.3σ)</td></tr><tr><td>SO2</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>DEF</td><td style="color:#2ecc71;font-family:monospace">0 (+0.0σ)</td></tr><tr><td>COH</td><td style="color:#2ecc71;font-family:monospace">380133 (-2.6σ)</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-nevados-de-chillan" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
+                popup_35db0339e8659541eb2f920427cb7e0c.setContent(html_8847ce3d0c82f0453d1b2741828bfa43);
             
         
 
-        circle_marker_73d0328f33be7a743df9be5c3561bcf1.bindPopup(popup_c1ff15f657e16a1d77e6decfafda89b8)
+        circle_marker_01659114f9c247ff4304f6d22d2065a2.bindPopup(popup_35db0339e8659541eb2f920427cb7e0c)
         ;
 
         
     
     
-            circle_marker_73d0328f33be7a743df9be5c3561bcf1.bindTooltip(
+            circle_marker_01659114f9c247ff4304f6d22d2065a2.bindTooltip(
                 `<div>
                      Nevados de Chillan — orange
                  </div>`,
@@ -510,21 +529,21 @@
             );
         
     
-            var marker_384de67084e5e4f5ba3fb281b0eb9dad = L.marker(
+            var marker_08df8b71fb7346e20bf940da737b2ecd = L.marker(
                 [-36.86, -71.38],
                 {
 }
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-            var div_icon_38d1937683fc1bca1f30f8a9031bb9cf = L.divIcon({
+            var div_icon_eb20aceb06a687c302e8bd7621a70c31 = L.divIcon({
   "html": "\u003cdiv style=\"font-size:10px;color:#fff;text-shadow:1px 1px 2px #000;transform:translate(12px,-6px);white-space:nowrap;font-weight:600\"\u003eNevados de Chillan\u003c/div\u003e",
   "className": "empty",
 });
         
     
                 {
-                    const element = marker_384de67084e5e4f5ba3fb281b0eb9dad.getElement();
+                    const element = marker_08df8b71fb7346e20bf940da737b2ecd.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -532,33 +551,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_384de67084e5e4f5ba3fb281b0eb9dad.setIcon(div_icon_38d1937683fc1bca1f30f8a9031bb9cf);
+                marker_08df8b71fb7346e20bf940da737b2ecd.setIcon(div_icon_eb20aceb06a687c302e8bd7621a70c31);
             
     
-            var circle_marker_2060928782cd425cba2c3800f5ab0bee = L.circleMarker(
+            var circle_marker_9fe9f3920d519cad62f28e5757181181 = L.circleMarker(
                 [-37.85, -71.17],
                 {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-        var popup_70401729f5db0de41c13e2f594f8b81f = L.popup({
+        var popup_9702246e77c2871741aa2c62c50c69fb = L.popup({
   "maxWidth": 240,
 });
 
         
             
-                var html_7f1ab96fb2cc4a924a9d3498b9f511e5 = $(`<div id="html_7f1ab96fb2cc4a924a9d3498b9f511e5" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Copahue</b><br><span style="color:#666;font-size:11px">Smithsonian 357090</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>SO2</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>DEF</td><td style="color:#2ecc71;font-family:monospace">0 (+0.0σ)</td></tr><tr><td>COH</td><td style="color:#2ecc71;font-family:monospace">261242 (-2.8σ)</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-copahue" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
-                popup_70401729f5db0de41c13e2f594f8b81f.setContent(html_7f1ab96fb2cc4a924a9d3498b9f511e5);
+                var html_f512563884c27b5c73010b0770141adc = $(`<div id="html_f512563884c27b5c73010b0770141adc" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Copahue</b><br><span style="color:#666;font-size:11px">Smithsonian 357090</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>SO2</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>DEF</td><td style="color:#2ecc71;font-family:monospace">0 (+0.0σ)</td></tr><tr><td>COH</td><td style="color:#2ecc71;font-family:monospace">261242 (-2.8σ)</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-copahue" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
+                popup_9702246e77c2871741aa2c62c50c69fb.setContent(html_f512563884c27b5c73010b0770141adc);
             
         
 
-        circle_marker_2060928782cd425cba2c3800f5ab0bee.bindPopup(popup_70401729f5db0de41c13e2f594f8b81f)
+        circle_marker_9fe9f3920d519cad62f28e5757181181.bindPopup(popup_9702246e77c2871741aa2c62c50c69fb)
         ;
 
         
     
     
-            circle_marker_2060928782cd425cba2c3800f5ab0bee.bindTooltip(
+            circle_marker_9fe9f3920d519cad62f28e5757181181.bindTooltip(
                 `<div>
                      Copahue — green
                  </div>`,
@@ -568,21 +587,21 @@
             );
         
     
-            var marker_5d06a97e2016264cba19b8e9449f3a22 = L.marker(
+            var marker_5204a5b758e5ff3e2c919c9c103b0d32 = L.marker(
                 [-37.85, -71.17],
                 {
 }
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-            var div_icon_82741a46e591768706f621da4842ace0 = L.divIcon({
+            var div_icon_868c8ed905a23945e9396e162085d37e = L.divIcon({
   "html": "\u003cdiv style=\"font-size:10px;color:#fff;text-shadow:1px 1px 2px #000;transform:translate(12px,-6px);white-space:nowrap;font-weight:600\"\u003eCopahue\u003c/div\u003e",
   "className": "empty",
 });
         
     
                 {
-                    const element = marker_5d06a97e2016264cba19b8e9449f3a22.getElement();
+                    const element = marker_5204a5b758e5ff3e2c919c9c103b0d32.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -590,33 +609,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_5d06a97e2016264cba19b8e9449f3a22.setIcon(div_icon_82741a46e591768706f621da4842ace0);
+                marker_5204a5b758e5ff3e2c919c9c103b0d32.setIcon(div_icon_868c8ed905a23945e9396e162085d37e);
             
     
-            var circle_marker_e4c66aa6b9d8980e6e300c4e2d61a061 = L.circleMarker(
+            var circle_marker_b46177c9b1807eaf7b4fe645c73132b6 = L.circleMarker(
                 [-38.69, -71.73],
                 {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-        var popup_8fae15b060c6e340ebb952b93e90ee57 = L.popup({
+        var popup_d3e2da23cbfeaeee8c4e35bd82d9c29a = L.popup({
   "maxWidth": 240,
 });
 
         
             
-                var html_d3924692c35995c1e2a8bc0c23967bf7 = $(`<div id="html_d3924692c35995c1e2a8bc0c23967bf7" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Llaima</b><br><span style="color:#666;font-size:11px">Smithsonian 357110</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>SO2</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>DEF</td><td style="color:#2ecc71;font-family:monospace">0 (+0.0σ)</td></tr><tr><td>COH</td><td style="color:#2ecc71;font-family:monospace">317940 (-2.7σ)</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-llaima" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
-                popup_8fae15b060c6e340ebb952b93e90ee57.setContent(html_d3924692c35995c1e2a8bc0c23967bf7);
+                var html_0989bf61adf52d586adb27bb2e3faef8 = $(`<div id="html_0989bf61adf52d586adb27bb2e3faef8" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Llaima</b><br><span style="color:#666;font-size:11px">Smithsonian 357110</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>SO2</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>DEF</td><td style="color:#2ecc71;font-family:monospace">0 (+0.0σ)</td></tr><tr><td>COH</td><td style="color:#2ecc71;font-family:monospace">317940 (-2.7σ)</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-llaima" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
+                popup_d3e2da23cbfeaeee8c4e35bd82d9c29a.setContent(html_0989bf61adf52d586adb27bb2e3faef8);
             
         
 
-        circle_marker_e4c66aa6b9d8980e6e300c4e2d61a061.bindPopup(popup_8fae15b060c6e340ebb952b93e90ee57)
+        circle_marker_b46177c9b1807eaf7b4fe645c73132b6.bindPopup(popup_d3e2da23cbfeaeee8c4e35bd82d9c29a)
         ;
 
         
     
     
-            circle_marker_e4c66aa6b9d8980e6e300c4e2d61a061.bindTooltip(
+            circle_marker_b46177c9b1807eaf7b4fe645c73132b6.bindTooltip(
                 `<div>
                      Llaima — green
                  </div>`,
@@ -626,21 +645,21 @@
             );
         
     
-            var marker_5ffbafc55fbc6dca7d78420d980f3a58 = L.marker(
+            var marker_4bd8f6121520be6cad749fa0122374df = L.marker(
                 [-38.69, -71.73],
                 {
 }
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-            var div_icon_9eb360aa841af247304daa2cf0efd6fe = L.divIcon({
+            var div_icon_00535316db9502fae0f56d61112356fe = L.divIcon({
   "html": "\u003cdiv style=\"font-size:10px;color:#fff;text-shadow:1px 1px 2px #000;transform:translate(12px,-6px);white-space:nowrap;font-weight:600\"\u003eLlaima\u003c/div\u003e",
   "className": "empty",
 });
         
     
                 {
-                    const element = marker_5ffbafc55fbc6dca7d78420d980f3a58.getElement();
+                    const element = marker_4bd8f6121520be6cad749fa0122374df.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -648,33 +667,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_5ffbafc55fbc6dca7d78420d980f3a58.setIcon(div_icon_9eb360aa841af247304daa2cf0efd6fe);
+                marker_4bd8f6121520be6cad749fa0122374df.setIcon(div_icon_00535316db9502fae0f56d61112356fe);
             
     
-            var circle_marker_ea5be4e8bce04215ba9c1cda9f1854af = L.circleMarker(
+            var circle_marker_eec46a2c3c4bc4a3b9f0a14973b7e85e = L.circleMarker(
                 [-39.42, -71.93],
                 {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-        var popup_30b1c35d6192fff6d55c88a27d062ffe = L.popup({
+        var popup_20ca309deaca86ae5bf0edd4ce03ee13 = L.popup({
   "maxWidth": 240,
 });
 
         
             
-                var html_6eed38354f8110ef11c7b286caf5ba6f = $(`<div id="html_6eed38354f8110ef11c7b286caf5ba6f" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Villarrica</b><br><span style="color:#666;font-size:11px">Smithsonian 357120</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>SO2</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>DEF</td><td style="color:#7f8c8d;font-family:monospace">0.000319 (—)</td></tr><tr><td>COH</td><td style="color:#7f8c8d;font-family:monospace">530905 (—)</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-villarrica" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
-                popup_30b1c35d6192fff6d55c88a27d062ffe.setContent(html_6eed38354f8110ef11c7b286caf5ba6f);
+                var html_3875f24650eebe608ee3b6ce3c48ff79 = $(`<div id="html_3875f24650eebe608ee3b6ce3c48ff79" style="width: 100.0%; height: 100.0%;"><div style="font-family:system-ui;font-size:12px;min-width:180px"><b style="font-size:13px;color:#222">Villarrica</b><br><span style="color:#666;font-size:11px">Smithsonian 357120</span><table style="margin-top:6px;font-size:11px;border-collapse:collapse"><tr><td>SWIR</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>SO2</td><td style="color:#2ecc71;font-family:monospace">0.1 (+0.0σ)</td></tr><tr><td>DEF</td><td style="color:#7f8c8d;font-family:monospace">0.000319 (—)</td></tr><tr><td>COH</td><td style="color:#7f8c8d;font-family:monospace">530905 (—)</td></tr></table><a href="https://mendozavolcanic.github.io/MOUNTS-Chile/#v-villarrica" style="font-size:11px;color:#0969da">Ver detalle &rarr;</a></div></div>`)[0];
+                popup_20ca309deaca86ae5bf0edd4ce03ee13.setContent(html_3875f24650eebe608ee3b6ce3c48ff79);
             
         
 
-        circle_marker_ea5be4e8bce04215ba9c1cda9f1854af.bindPopup(popup_30b1c35d6192fff6d55c88a27d062ffe)
+        circle_marker_eec46a2c3c4bc4a3b9f0a14973b7e85e.bindPopup(popup_20ca309deaca86ae5bf0edd4ce03ee13)
         ;
 
         
     
     
-            circle_marker_ea5be4e8bce04215ba9c1cda9f1854af.bindTooltip(
+            circle_marker_eec46a2c3c4bc4a3b9f0a14973b7e85e.bindTooltip(
                 `<div>
                      Villarrica — green
                  </div>`,
@@ -684,21 +703,21 @@
             );
         
     
-            var marker_ae83924b831ddd24a859fbb77b5f6103 = L.marker(
+            var marker_555f72bac65b4f23108998972fa45991 = L.marker(
                 [-39.42, -71.93],
                 {
 }
-            ).addTo(map_83164f8224ceaf8439b4f311acd4d937);
+            ).addTo(map_04693f5f4ef482fd1186f31b3a17552f);
         
     
-            var div_icon_a0ebad1c18419beb533b1604e1da1941 = L.divIcon({
+            var div_icon_435bb87673dbf6dd7e6f3e29565db4e7 = L.divIcon({
   "html": "\u003cdiv style=\"font-size:10px;color:#fff;text-shadow:1px 1px 2px #000;transform:translate(12px,-6px);white-space:nowrap;font-weight:600\"\u003eVillarrica\u003c/div\u003e",
   "className": "empty",
 });
         
     
                 {
-                    const element = marker_ae83924b831ddd24a859fbb77b5f6103.getElement();
+                    const element = marker_555f72bac65b4f23108998972fa45991.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -706,7 +725,7 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_ae83924b831ddd24a859fbb77b5f6103.setIcon(div_icon_a0ebad1c18419beb533b1604e1da1941);
+                marker_555f72bac65b4f23108998972fa45991.setIcon(div_icon_435bb87673dbf6dd7e6f3e29565db4e7);
             
 </script>
 </html>
