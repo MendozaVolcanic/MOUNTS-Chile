@@ -1,21 +1,9 @@
 {
-  "generated_at": "2026-12-23T14:03:00.550745+00:00",
+  "generated_at": "2026-12-23T23:14:58.188227+00:00",
   "lookback_days": 30,
   "threshold": 3.0,
-  "count": 16,
+  "count": 13,
   "alerts": [
-    {
-      "date": "2026-11-23T14:36:49",
-      "value": 37.0,
-      "baseline": 0.1,
-      "zscore": 73.8,
-      "run_length": 1,
-      "persistent": false,
-      "volcano": "Nevados de Chillan",
-      "volcano_key": "nevados-de-chillan",
-      "product": "SWIR",
-      "unit": "S2Pix"
-    },
     {
       "date": "2026-12-03T14:36:49",
       "value": 36.0,
@@ -157,30 +145,6 @@
       "persistent": false,
       "volcano": "Nevados de Chillan",
       "volcano_key": "nevados-de-chillan",
-      "product": "SWIR",
-      "unit": "S2Pix"
-    },
-    {
-      "date": "2026-11-23T14:36:49",
-      "value": 2.0,
-      "baseline": 0.1,
-      "zscore": 3.8,
-      "run_length": 1,
-      "persistent": false,
-      "volcano": "Lascar",
-      "volcano_key": "lascar",
-      "product": "SWIR",
-      "unit": "S2Pix"
-    },
-    {
-      "date": "2026-11-23T14:36:49",
-      "value": 2.0,
-      "baseline": 0.1,
-      "zscore": 3.8,
-      "run_length": 1,
-      "persistent": false,
-      "volcano": "Copahue",
-      "volcano_key": "copahue",
       "product": "SWIR",
       "unit": "S2Pix"
     },

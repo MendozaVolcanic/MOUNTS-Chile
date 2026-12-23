@@ -1046,7 +1046,8 @@
         "2026-12-15T14:27:51",
         "2026-12-17T14:27:51",
         "2026-12-18T14:37:41",
-        "2026-12-20T14:27:19"
+        "2026-12-20T14:27:19",
+        "2026-12-23T14:36:49"
       ],
       "y": [
         10.0,
@@ -2086,6 +2087,7 @@
         0.1,
         0.1,
         6.0,
+        0.1,
         0.1,
         0.1,
         0.1,
@@ -3134,15 +3136,16 @@
         "data_mounts/villarrica/2026/villarrica_20261215T142751_B12B11B8A_nir.png",
         "data_mounts/villarrica/2026/villarrica_20261217T142751_B12B11B8A_nir.png",
         "data_mounts/villarrica/2026/villarrica_20261218T143741_B12B11B8A_nir.png",
-        "data_mounts/villarrica/2026/villarrica_20261220T142719_B12B11B8A_nir.png"
+        "data_mounts/villarrica/2026/villarrica_20261220T142719_B12B11B8A_nir.png",
+        "data_mounts/villarrica/2026/villarrica_20261223T143649_B12B11B8A_nir.png"
       ]
     },
     {
       "name": "tbar_nir",
       "x": [
-        "2026-12-20T14:27:19",
-        "2026-12-20T14:27:19",
-        "2026-12-20T14:27:19"
+        "2026-12-23T14:36:49",
+        "2026-12-23T14:36:49",
+        "2026-12-23T14:36:49"
       ],
       "y": [
         0.1,
@@ -6501,7 +6504,8 @@
         "2026-12-20T18:28:04",
         "2026-12-21T18:08:05",
         "2026-12-21T19:48:04",
-        "2026-12-22T19:28:04"
+        "2026-12-22T19:28:04",
+        "2026-12-23T19:13:04"
       ],
       "y": [
         0.1,
@@ -8593,6 +8597,7 @@
         0.1,
         0.1,
         61.9,
+        0.1,
         0.1,
         0.1,
         0.1,
@@ -13201,15 +13206,16 @@
         "data_mounts/villarrica/2026/villarrica_20261220T1828_SO2_PBL.png",
         "data_mounts/villarrica/2026/villarrica_20261221T1808_SO2_PBL.png",
         "data_mounts/villarrica/2026/villarrica_20261221T1948_SO2_PBL.png",
-        "data_mounts/villarrica/2026/villarrica_20261222T1928_SO2_PBL.png"
+        "data_mounts/villarrica/2026/villarrica_20261222T1928_SO2_PBL.png",
+        "data_mounts/villarrica/2026/villarrica_20261223T1913_SO2_PBL.png"
       ]
     },
     {
       "name": "tbar_so2",
       "x": [
-        "2026-12-22T19:28:04",
-        "2026-12-22T19:28:04",
-        "2026-12-22T19:28:04"
+        "2026-12-23T19:13:04",
+        "2026-12-23T19:13:04",
+        "2026-12-23T19:13:04"
       ],
       "y": [
         0.1,
@@ -16393,5 +16399,5 @@
       ]
     }
   ],
-  "fetched_at": "2026-12-23T14:02:28.143258+00:00"
+  "fetched_at": "2026-12-23T23:14:31.166573+00:00"
 }
