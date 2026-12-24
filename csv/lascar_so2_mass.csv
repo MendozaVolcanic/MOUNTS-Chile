@@ -2567,3 +2567,4 @@ date,value,detection,unit,product,sensor,image_path,image_url
 2026-12-21T18:13:04,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/lascar/2026/lascar_20261221T1813_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/lascar/2026/lascar_20261221T1813_SO2_PBL.png
 2026-12-22T17:53:04,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/lascar/2026/lascar_20261222T1753_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/lascar/2026/lascar_20261222T1753_SO2_PBL.png
 2026-12-23T17:38:05,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/lascar/2026/lascar_20261223T1738_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/lascar/2026/lascar_20261223T1738_SO2_PBL.png
+2026-12-23T19:18:05,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/lascar/2026/lascar_20261223T1918_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/lascar/2026/lascar_20261223T1918_SO2_PBL.png
