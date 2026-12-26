@@ -1350,3 +1350,4 @@ date,volcano,value,detection,unit,track,product,sensor,image_path
 2026-12-20T09:56:05,Nevados de Chillan,380133.0,true,Npix_coh<0.5,desc,coh_desc,Sentinel-1,data_mounts/nevadoschillan/2026/nevadoschillan_20261208T095606_20261220T095605_VV_coh.png
 2026-12-20T09:56:30,Copahue,261242.0,true,Npix_coh<0.5,desc,coh_desc,Sentinel-1,data_mounts/copahue/2026/copahue_20261208T095630_20261220T095630_VV_coh.png
 2026-12-20T09:56:30,Llaima,317940.0,true,Npix_coh<0.5,desc,coh_desc,Sentinel-1,data_mounts/llaima/2026/llaima_20261208T095630_20261220T095630_VV_coh.png
+2026-12-25T10:00:37,Lascar,4359.0,true,Npix_coh<0.5,desc,coh_desc,Sentinel-1,data_mounts/lascar/2026/lascar_20261213T100037_20261225T100037_VV_coh.png
