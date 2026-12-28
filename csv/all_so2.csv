@@ -16391,3 +16391,5 @@ date,volcano,value,detection,unit,track,product,sensor,image_path
 2026-12-27T19:38:05,Nevados de Chillan,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/nevadoschillan/2026/nevadoschillan_20261227T1938_SO2_PBL.png
 2026-12-27T19:38:05,Planchon-Peteroa,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/planchonpeteroa/2026/planchonpeteroa_20261227T1938_SO2_PBL.png
 2026-12-27T19:38:05,Villarrica,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/villarrica/2026/villarrica_20261227T1938_SO2_PBL.png
+2026-12-28T17:43:04,Lascar,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/lascar/2026/lascar_20261228T1743_SO2_PBL.png
+2026-12-28T19:23:04,Lascar,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/lascar/2026/lascar_20261228T1923_SO2_PBL.png
