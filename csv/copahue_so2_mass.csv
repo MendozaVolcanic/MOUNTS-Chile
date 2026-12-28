@@ -2872,3 +2872,4 @@ date,value,detection,unit,product,sensor,image_path,image_url
 2026-12-26T18:18:04,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/copahue/2026/copahue_20261226T1818_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/copahue/2026/copahue_20261226T1818_SO2_PBL.png
 2026-12-26T19:58:04,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/copahue/2026/copahue_20261226T1958_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/copahue/2026/copahue_20261226T1958_SO2_PBL.png
 2026-12-27T17:58:04,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/copahue/2026/copahue_20261227T1758_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/copahue/2026/copahue_20261227T1758_SO2_PBL.png
+2026-12-27T19:38:05,0.1,false,tons,so2_mass,Sentinel-5P,data_mounts/copahue/2026/copahue_20261227T1938_SO2_PBL.png,http://www.mounts-project.com/static/data_mounts/copahue/2026/copahue_20261227T1938_SO2_PBL.png
