@@ -35,10 +35,10 @@
     "old_date": "20261220"
   },
   "villarrica": {
-    "new": "latest/villarrica/diff/new_villarrica_20261225T142751_B12B11B8A_nir.png",
-    "old": "latest/villarrica/diff/old_villarrica_20261223T143649_B12B11B8A_nir.png",
+    "new": "latest/villarrica/diff/new_villarrica_20261228T143741_B12B11B8A_nir.png",
+    "old": "latest/villarrica/diff/old_villarrica_20261225T142751_B12B11B8A_nir.png",
     "diff": "latest/villarrica/diff/diff.png",
-    "new_date": "20261225",
-    "old_date": "20261223"
+    "new_date": "20261228",
+    "old_date": "20261225"
   }
 }
