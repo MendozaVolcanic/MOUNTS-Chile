@@ -1352,3 +1352,6 @@ date,volcano,value,detection,unit,track,product,sensor,image_path
 2026-12-20T09:56:30,Llaima,317940.0,true,Npix_coh<0.5,desc,coh_desc,Sentinel-1,data_mounts/llaima/2026/llaima_20261208T095630_20261220T095630_VV_coh.png
 2026-12-25T10:00:37,Lascar,4359.0,true,Npix_coh<0.5,desc,coh_desc,Sentinel-1,data_mounts/lascar/2026/lascar_20261213T100037_20261225T100037_VV_coh.png
 2026-12-27T23:26:56,Planchon-Peteroa,412094.0,true,Npix_coh<0.5,asc,coh_asc,Sentinel-1,data_mounts/planchonpeteroa/2026/planchonpeteroa_20261215T232656_20261227T232656_VV_coh.png
+2027-01-01T09:56:05,Nevados de Chillan,340297.0,true,Npix_coh<0.5,desc,coh_desc,Sentinel-1,data_mounts/nevadoschillan/2027/nevadoschillan_20261220T095605_20270101T095605_VV_coh.png
+2027-01-01T09:56:29,Copahue,158717.0,true,Npix_coh<0.5,desc,coh_desc,Sentinel-1,data_mounts/copahue/2027/copahue_20261220T095630_20270101T095629_VV_coh.png
+2027-01-01T09:56:29,Llaima,329511.0,true,Npix_coh<0.5,desc,coh_desc,Sentinel-1,data_mounts/llaima/2027/llaima_20261220T095630_20270101T095629_VV_coh.png

@@ -16419,3 +16419,5 @@ date,volcano,value,detection,unit,track,product,sensor,image_path
 2026-12-31T18:28:04,Lascar,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/lascar/2026/lascar_20261231T1828_SO2_PBL.png
 2026-12-31T20:03:05,Llaima,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/llaima/2026/llaima_20261231T2003_SO2_PBL.png
 2026-12-31T20:03:05,Villarrica,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/villarrica/2026/villarrica_20261231T2003_SO2_PBL.png
+2027-01-01T18:03:04,Villarrica,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/villarrica/2027/villarrica_20270101T1803_SO2_PBL.png
+2027-01-01T18:08:04,Lascar,0.1,false,tons,,so2_mass,Sentinel-5P,data_mounts/lascar/2027/lascar_20270101T1808_SO2_PBL.png
