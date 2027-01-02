@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:43:53.692078+00:00",
+  "generated_at": "2027-01-02T18:34:22.192676+00:00",
   "volcanoes": {
     "lascar": {
       "name": "Lascar",
@@ -10,7 +10,7 @@
           "latest_date": "2026-12-30T14:37:41",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 64.1,
+          "age_hours": 75.9,
           "stale": false,
           "n_total": 487,
           "sparkline_x": [
@@ -69,7 +69,7 @@
           "latest_date": "2027-01-01T18:08:04",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 12.6,
+          "age_hours": 24.4,
           "stale": false,
           "n_total": 2579,
           "sparkline_x": [
@@ -286,7 +286,7 @@
           "latest_date": "2026-12-25T10:00:37",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 188.7,
+          "age_hours": 200.6,
           "stale": false,
           "n_total": 260,
           "sparkline_x": [
@@ -318,7 +318,7 @@
           "latest_date": "2026-12-25T10:00:37",
           "zscore_now": -1.102338714973217,
           "severity": "green",
-          "age_hours": 188.7,
+          "age_hours": 200.6,
           "stale": false,
           "n_total": 260,
           "sparkline_x": [
@@ -357,7 +357,7 @@
           "latest_date": "2026-12-30T14:37:41",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 64.1,
+          "age_hours": 75.9,
           "stale": false,
           "n_total": 962,
           "sparkline_x": [
@@ -460,7 +460,7 @@
           "latest_date": "2027-01-01T19:43:05",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 11.0,
+          "age_hours": 22.9,
           "stale": false,
           "n_total": 2824,
           "sparkline_x": [
@@ -699,7 +699,7 @@
           "latest_date": "2026-12-27T23:26:56",
           "zscore_now": -0.0002628,
           "severity": "green",
-          "age_hours": 127.3,
+          "age_hours": 139.1,
           "stale": false,
           "n_total": 232,
           "sparkline_x": [
@@ -731,7 +731,7 @@
           "latest_date": "2026-12-27T23:26:56",
           "zscore_now": -1.542417824188093,
           "severity": "green",
-          "age_hours": 127.3,
+          "age_hours": 139.1,
           "stale": false,
           "n_total": 232,
           "sparkline_x": [
@@ -781,7 +781,7 @@
           "latest_date": "2026-12-30T14:37:41",
           "zscore_now": 0.1342281879194631,
           "severity": "green",
-          "age_hours": 64.1,
+          "age_hours": 75.9,
           "stale": false,
           "n_total": 811,
           "sparkline_x": [
@@ -876,7 +876,7 @@
           "latest_date": "2027-01-01T19:43:05",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 11.0,
+          "age_hours": 22.9,
           "stale": false,
           "n_total": 2891,
           "sparkline_x": [
@@ -1115,7 +1115,7 @@
           "latest_date": "2027-01-01T09:56:05",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 20.8,
+          "age_hours": 32.6,
           "stale": false,
           "n_total": 176,
           "sparkline_x": [
@@ -1147,7 +1147,7 @@
           "latest_date": "2027-01-01T09:56:05",
           "zscore_now": -2.8272748272748274,
           "severity": "green",
-          "age_hours": 20.8,
+          "age_hours": 32.6,
           "stale": false,
           "n_total": 176,
           "sparkline_x": [
@@ -1186,7 +1186,7 @@
           "latest_date": "2026-12-30T14:37:41",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 64.1,
+          "age_hours": 75.9,
           "stale": false,
           "n_total": 963,
           "sparkline_x": [
@@ -1289,7 +1289,7 @@
           "latest_date": "2027-01-01T19:43:05",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 11.0,
+          "age_hours": 22.9,
           "stale": false,
           "n_total": 2880,
           "sparkline_x": [
@@ -1528,7 +1528,7 @@
           "latest_date": "2027-01-01T09:56:29",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 20.8,
+          "age_hours": 32.6,
           "stale": false,
           "n_total": 222,
           "sparkline_x": [
@@ -1560,7 +1560,7 @@
           "latest_date": "2027-01-01T09:56:29",
           "zscore_now": -3.0519019287647455,
           "severity": "green",
-          "age_hours": 20.8,
+          "age_hours": 32.6,
           "stale": false,
           "n_total": 223,
           "sparkline_x": [
@@ -1599,7 +1599,7 @@
           "latest_date": "2026-12-30T14:27:19",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 64.3,
+          "age_hours": 76.1,
           "stale": false,
           "n_total": 280,
           "sparkline_x": [
@@ -1658,7 +1658,7 @@
           "latest_date": "2027-01-01T19:43:05",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 11.0,
+          "age_hours": 22.9,
           "stale": false,
           "n_total": 1895,
           "sparkline_x": [
@@ -1907,7 +1907,7 @@
           "latest_date": "2027-01-01T09:56:29",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 20.8,
+          "age_hours": 32.6,
           "stale": false,
           "n_total": 125,
           "sparkline_x": [
@@ -1939,7 +1939,7 @@
           "latest_date": "2027-01-01T09:56:29",
           "zscore_now": -1.4233461987254286,
           "severity": "green",
-          "age_hours": 20.8,
+          "age_hours": 32.6,
           "stale": false,
           "n_total": 125,
           "sparkline_x": [
@@ -1978,7 +1978,7 @@
           "latest_date": "2026-12-30T14:27:19",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 64.3,
+          "age_hours": 76.1,
           "stale": false,
           "n_total": 1046,
           "sparkline_x": [
@@ -2073,7 +2073,7 @@
           "latest_date": "2027-01-01T19:43:05",
           "zscore_now": 0.0,
           "severity": "green",
-          "age_hours": 11.0,
+          "age_hours": 22.9,
           "stale": false,
           "n_total": 3362,
           "sparkline_x": [
@@ -2320,7 +2320,7 @@
           "latest_date": "2026-06-22T09:57:51",
           "zscore_now": null,
           "severity": "stale",
-          "age_hours": 4652.8,
+          "age_hours": 4664.6,
           "stale": true,
           "n_total": 241,
           "sparkline_x": [
@@ -2344,7 +2344,7 @@
           "latest_date": "2026-06-22T09:57:51",
           "zscore_now": null,
           "severity": "stale",
-          "age_hours": 4652.8,
+          "age_hours": 4664.6,
           "stale": true,
           "n_total": 241,
           "sparkline_x": [
