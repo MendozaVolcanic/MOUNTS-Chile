@@ -5349,7 +5349,9 @@
         "2026-12-28T19:18:04",
         "2026-12-29T18:58:04",
         "2026-12-30T18:43:04",
-        "2026-12-31T18:23:04"
+        "2026-12-31T18:23:04",
+        "2027-01-01T18:03:04",
+        "2027-01-01T19:43:05"
       ],
       "y": [
         0.1,
@@ -5734,6 +5736,8 @@
         0.1,
         0.1,
         669.0,
+        0.1,
+        0.1,
         0.1,
         0.1,
         0.1,
@@ -11131,15 +11135,17 @@
         "data_mounts/nevadoschillan/2026/nevadoschillan_20261228T1918_SO2_PBL.png",
         "data_mounts/nevadoschillan/2026/nevadoschillan_20261229T1858_SO2_PBL.png",
         "data_mounts/nevadoschillan/2026/nevadoschillan_20261230T1843_SO2_PBL.png",
-        "data_mounts/nevadoschillan/2026/nevadoschillan_20261231T1823_SO2_PBL.png"
+        "data_mounts/nevadoschillan/2026/nevadoschillan_20261231T1823_SO2_PBL.png",
+        "data_mounts/nevadoschillan/2027/nevadoschillan_20270101T1803_SO2_PBL.png",
+        "data_mounts/nevadoschillan/2027/nevadoschillan_20270101T1943_SO2_PBL.png"
       ]
     },
     {
       "name": "tbar_so2",
       "x": [
-        "2026-12-31T18:23:04",
-        "2026-12-31T18:23:04",
-        "2026-12-31T18:23:04"
+        "2027-01-01T19:43:05",
+        "2027-01-01T19:43:05",
+        "2027-01-01T19:43:05"
       ],
       "y": [
         0.1,
@@ -12850,5 +12856,5 @@
       ]
     }
   ],
-  "fetched_at": "2027-01-01T20:01:10.211548+00:00"
+  "fetched_at": "2027-01-02T06:42:52.144471+00:00"
 }

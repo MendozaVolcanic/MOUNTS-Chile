@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:03:13.723278+00:00",
+  "generated_at": "2027-01-02T06:43:58.203842+00:00",
   "gaps": {
     "lascar": {
       "swir": {
@@ -109,21 +109,21 @@
     },
     "planchon-peteroa": {
       "swir": {
-        "n_observations": 961,
+        "n_observations": 962,
         "first_date": "2020-10-07T14:27:41",
-        "last_date": "2026-12-30T14:27:19",
-        "total_span_days": 2274,
-        "coverage_pct": 211.3,
+        "last_date": "2026-12-30T14:37:41",
+        "total_span_days": 2275,
+        "coverage_pct": 211.4,
         "n_gaps": 0,
         "largest_gap_days": 0,
         "gaps_top5": []
       },
       "so2": {
-        "n_observations": 2822,
+        "n_observations": 2824,
         "first_date": "2020-10-06T17:59:31",
-        "last_date": "2026-12-31T18:23:04",
-        "total_span_days": 2277,
-        "coverage_pct": 123.9,
+        "last_date": "2027-01-01T19:43:05",
+        "total_span_days": 2278,
+        "coverage_pct": 124.0,
         "n_gaps": 3,
         "largest_gap_days": 10,
         "gaps_top5": [
@@ -206,10 +206,10 @@
         ]
       },
       "so2": {
-        "n_observations": 2889,
+        "n_observations": 2891,
         "first_date": "2020-10-06T17:59:31",
-        "last_date": "2026-12-31T18:23:04",
-        "total_span_days": 2277,
+        "last_date": "2027-01-01T19:43:05",
+        "total_span_days": 2278,
         "coverage_pct": 126.9,
         "n_gaps": 2,
         "largest_gap_days": 10,
@@ -291,20 +291,20 @@
     },
     "copahue": {
       "swir": {
-        "n_observations": 962,
+        "n_observations": 963,
         "first_date": "2020-10-07T14:27:41",
-        "last_date": "2026-12-30T14:27:19",
-        "total_span_days": 2274,
-        "coverage_pct": 211.5,
+        "last_date": "2026-12-30T14:37:41",
+        "total_span_days": 2275,
+        "coverage_pct": 211.6,
         "n_gaps": 0,
         "largest_gap_days": 0,
         "gaps_top5": []
       },
       "so2": {
-        "n_observations": 2878,
+        "n_observations": 2880,
         "first_date": "2020-10-06T17:59:31",
-        "last_date": "2026-12-31T18:23:04",
-        "total_span_days": 2277,
+        "last_date": "2027-01-01T19:43:05",
+        "total_span_days": 2278,
         "coverage_pct": 126.4,
         "n_gaps": 2,
         "largest_gap_days": 10,
@@ -392,10 +392,10 @@
         ]
       },
       "so2": {
-        "n_observations": 1893,
+        "n_observations": 1895,
         "first_date": "2023-01-21T18:08:00",
-        "last_date": "2026-12-31T20:03:05",
-        "total_span_days": 1440,
+        "last_date": "2027-01-01T19:43:05",
+        "total_span_days": 1441,
         "coverage_pct": 131.5,
         "n_gaps": 2,
         "largest_gap_days": 10,
@@ -467,10 +467,10 @@
         "gaps_top5": []
       },
       "so2": {
-        "n_observations": 3361,
+        "n_observations": 3362,
         "first_date": "2020-01-01T18:31:02",
-        "last_date": "2027-01-01T18:03:04",
-        "total_span_days": 2556,
+        "last_date": "2027-01-01T19:43:05",
+        "total_span_days": 2557,
         "coverage_pct": 131.5,
         "n_gaps": 3,
         "largest_gap_days": 10,
